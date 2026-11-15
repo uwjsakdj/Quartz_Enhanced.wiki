@@ -18,4 +18,3 @@ Here you can find information about datapack recipe customization, mod configura
 
 *   [Custom Resonance Recipes](https://github.com/uwjsakdj/Quartz_Enhanced/wiki/Custom-Resonance-Recipes)
 *   *🚧 Mod Configuration Guide (Coming Soon)*
-*   *🚧 Developer API & Source Code Architecture (Coming Soon)*
