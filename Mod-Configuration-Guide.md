@@ -19,6 +19,8 @@ From this interface, you can:
 *   **Mod Settings**: Use visual toggles and input boxes to adjust wand targets, damage radius, and Create recipe toggles.
 *   **Issue Report**: Quickly open the GitHub Issues page to report bugs or suggest features.
 
+![In-Game Visual Interface](https://raw.githubusercontent.com/uwjsakdj/Quartz_Enhanced/master/images/wiki%20images/In-Game%20Visual%20Interface.png)
+
 ---
 
 ## 📄 2. Configuration File
