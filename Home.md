@@ -6,7 +6,7 @@ Welcome to the official wiki for the Quartz Enhanced mod! Please choose your rol
 
 Here you can find information about the core gameplay, item guides, and survival tips.
 
-[text](url)
+*   [Getting Started](https://github.com/uwjsakdj/Quartz_Enhanced/wiki/Getting-Started)
 *   *🚧 Item & Equipment Catalog (Coming Soon)*
 
 ---
