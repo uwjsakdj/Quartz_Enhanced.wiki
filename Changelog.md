@@ -3,6 +3,16 @@
 Here you can find all the important updates and changes for Quartz Enhanced.
 
 ---
+## [1.9.2Beta]
+### Additions
+* **Blaze Resonance Stone**: Added, as preparation for the next stage of content.
+* **Custom Death Messages**: Added two new custom death messages for the **Prickly** effect and the **Resonance Workbench** explosion.
+
+### Changes
+* **Resonance Workbench Explosion Damage**: Reduced the damage caused by the **Resonance Workbench** explosion.
+* **Enchanted Golden Apple Recipe Safety Value**: Lowered the safety value for crafting **Enchanted Golden Apples** in the **Resonance Workbench**, making them rarer.
+
+---
 ## [1.9.1Beta]
 ### Additions
 * **New Effect - Leaf Phasing**: When active, you can pass through leaves and waterlogged leaves as if they were air. This is compatible with all blocks under the `minecraft:leaves` tag, as well as Mangrove Roots.
