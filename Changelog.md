@@ -3,6 +3,16 @@
 Here you can find all the important updates and changes for Quartz Enhanced.
 
 ---
+## [1.9.3Beta]
+### Additions
+* **Blaze Quartz Ingot**, **Blaze Quartz Nugget**, and **Blaze Quartz Block**: Added these new items in preparation for the upcoming equipment tier.
+
+### Changes
+* **Moonlight Blade Day/Night Detection**: Fixed the day/night detection logic for the **Moonlight Blade** in non-vanilla dimensions (e.g., The Aether).
+* **Moonlight Blade Skill Damage**: Reduced from 50% to 25% of the target's current (remaining) health (no longer based on max health).
+* **Moonlight Blade Skill Night Multiplier**: The skill damage is no longer affected by night environment multipliers.
+
+---
 ## [1.9.2Beta]
 ### Additions
 * **Blaze Resonance Stone**: Added, as preparation for the next stage of content.
