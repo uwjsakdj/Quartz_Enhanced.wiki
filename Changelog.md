@@ -3,6 +3,26 @@
 Here you can find all the important updates and changes for Quartz Enhanced.
 
 ---
+## [2.0.0]
+### Additions
+* **Blaze Quartz Sword**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Rapidly hitting 4 times in a row causes the 4th hit to deal fire damage to all creatures within 3 blocks in front of the player.
+* **Blaze Quartz Axe**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Right-click to switch between Normal and Charcoal modes. In Charcoal mode, mining logs drops charcoal.
+* **Blaze Quartz Pickaxe**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Mining ores directly drops the smelted result (the product obtained by smelting the ore in a furnace).
+* **Blaze Quartz Shovel**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Sneak + right-click on grass or flowers clears all grass and flowers within a 5×5×3 area. This does not clear saplings, crops, or berry bushes. Each cleared grass/flower has a 50% chance to drop 1 **Roasted Seeds**.
+* **Blaze Quartz Hoe**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire.
+* **Blaze Quartz Knife**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Cutting raw meat on a cutting board with this item drops the cooked product (e.g., cutting raw chicken yields **Cooked Chicken Cuts** and **Bone Meal**).
+* **Roasted Seeds**: Each grass/flower cleared by the **Blaze Quartz Shovel** has a 50% chance to drop 1 **Roasted Seeds**. Eating it restores 1 hunger point.
+
+### Changes
+* **Leaf Phasing**: While under the **Leaf Phasing** effect, you no longer take damage from berry bushes, and your movement speed while passing through leaves is 0.85× normal.
+
+### Known Issues
+* **Blaze Quartz Knife Cutting Board Sound**: When using the **Blaze Quartz Knife** to cut items on a cutting board, the sound played differs from the sound played when using a normal knife.
+
+### ⚠️ Notice
+* Starting from version 2.0.0, this mod will no longer maintain the following language files: `ja_jp`, `ko_kr`, `ru_ru`, `zh_hk`, and `zh_tw`. Future translation work will be handled by the community. To submit translations, please create an Issue or Pull Request on the GitHub repository.
+
+---
 ## [1.9.3Beta]
 ### Additions
 * **Blaze Quartz Ingot**, **Blaze Quartz Nugget**, and **Blaze Quartz Block**: Added these new items in preparation for the upcoming equipment tier.
