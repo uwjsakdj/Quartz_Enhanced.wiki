@@ -1,118 +1,143 @@
-# 📦 Items & Equipment
+# 📦 Items
 
-Quartz Enhanced adds three complete gear tiers — **Reinforced Quartz**, **Nature Quartz**, and **Blaze Quartz** — plus two legendary blades, a variety of foods, potions, and special materials. Use this page as a quick reference for what each item does.
+A complete index of every item, block, and consumable in Quartz Enhanced. Click any entry to view its full page.
 
 ## 📑 Quick Navigation
-- ⚔️ [Tools & Weapons](#️-tools--weapons)
-- 🛡️ [Armor](#️-armor)
-- 🍲 [Food](#-food)
-- 🧪 [Potions & Tipped Arrows](#-potions--tipped-arrows)
-- 🪨 [Materials & Machines](#-materials--machines)
+- [Materials & Components](#-materials--components)
+- [Food](#-food)
+- [Tools & Weapons](#-tools--weapons)
+- [Armor](#-armor)
+- [Machines](#-machines)
+- [Potions & Tipped Arrows](#-potions--tipped-arrows)
 
 ---
 
-## ⚔️ Tools & Weapons
+## 🪨 Materials & Components
 
-### Blaze Quartz Tier (Fire)
-All Blaze Quartz tools are fire-resistant, ignite targets for 5 seconds on hit, and feature unique abilities.
-
-| Item | Special Ability |
-| :--- | :--- |
-| Blaze Quartz Sword | 4-hit combo (within 80 ticks, full attack cooldown required) triggers an AOE fire burst in front of the player |
-| Blaze Quartz Axe | Right-click switches between Normal / Charcoal mode (20s cooldown). Charcoal mode drops charcoal from logs, costs 2× durability |
-| Blaze Quartz Pickaxe | Auto-smelts ore drops. Silk Touch disables; Fortune affects output amount |
-| Blaze Quartz Shovel | Sneak + right-click clears grass/flowers in a 5×5×3 area. Each cleared plant has 50% chance to drop Roasted Seeds |
-| Blaze Quartz Hoe | No special ability |
-| Blaze Quartz Knife | Cutting raw meat on a cutting board yields the cooked product |
-
-### Nature Quartz Tier (Life)
-All Nature Quartz tools grant bonus max health while held.
-
-| Item | Special Ability |
-| :--- | :--- |
-| Nature Quartz Sword | +8 max health; 1% chance to gain Strength II on hit |
-| Nature Quartz Axe | +8 max health; 15% extra log drops; 1% Haste II on log break; stripping costs no durability |
-| Nature Quartz Pickaxe | +8 max health; 1–9 XP per mined block; 1% Haste II |
-| Nature Quartz Shovel | +8 max health; flattens Aether grass/dirt without durability cost |
-| Nature Quartz Hoe | +8 max health |
-| Nature Quartz Knife | +4 max health; 100% double mob drops; 1% Strength II on hit |
-
-### Reinforced Quartz Tier (Base)
-Standard tools with basic stats. Reinforced Quartz Knife supports Farmer's Delight enchantments (Backstabbing, Efficiency).
-
-### Legendary Blades
+### Reinforced Quartz
 | Item | Description |
 | :--- | :--- |
-| **Chaos Blade** | Epic weapon. 8 damage. Attacks apply random buffs/debuffs; right-click fires Wither Skull / Dragon Fireball / Warden Sonic Boom (20s cooldown). Immune to Wither, Darkness, and Dragon Breath; 50% Sonic Boom resistance. Repaired 100 durability per Nether Star; Mending costs 3× XP |
-| **Moonlight Blade** | Epic weapon. 7 damage. Damage and attack speed scale with night / moon phase / rain (permanent full-moon bonus in the End). Right-click marks a target; 3 seconds later deals 25% of remaining health and applies Slowness III + Weakness III (15s cooldown). Only usable at night or in the End. Mending costs 2× XP |
+| [Unsmelted Quartz Mixture](Item-Unsmelted-Quartz-Mixture) | Pre-smelting material |
+| [Reinforced Quartz Ingot](Item-Reinforced-Quartz-Ingot) | Base-tier ingot |
+| [Reinforced Quartz Nugget](Item-Reinforced-Quartz-Nugget) | Base-tier nugget |
+| [Reinforced Quartz Block](Item-Reinforced-Quartz-Block) | Storage block for reinforced quartz ingots |
 
----
+### Nature Quartz
+| Item | Description |
+| :--- | :--- |
+| [Nature Quartz Ingot](Item-Nature-Quartz-Ingot) | Life-tier ingot |
+| [Nature Quartz Nugget](Item-Nature-Quartz-Nugget) | Life-tier nugget |
+| [Nature Quartz Block](Item-Nature-Quartz-Block) | Storage block for nature quartz ingots |
 
-## 🛡️ Armor
+### Blaze Quartz
+| Item | Description |
+| :--- | :--- |
+| [Blaze Quartz Ingot](Item-Blaze-Quartz-Ingot) | Fire-tier ingot, fire-resistant |
+| [Blaze Quartz Nugget](Item-Blaze-Quartz-Nugget) | Fire-tier nugget |
+| [Blaze Quartz Block](Item-Blaze-Quartz-Block) | Storage block for blaze quartz ingots |
 
-### Blaze Quartz Armor
-- **Any piece**: fire immunity, blocks ignition, sets melee attackers on fire
-- **Full set**: walk on source lava
-- Fire-resistant (won't burn in fire/lava)
+### Grinding & Jade
+| Item | Description |
+| :--- | :--- |
+| [Quartz Powder](Item-Quartz-Powder) | Obtained by grinding quartz on obsidian |
+| [Quartz Splinter](Item-Quartz-Splinter) | Rare grinding drop, used to brew Prickly potions |
+| [Quartz Jade](Item-Quartz-Jade) | Crafting component |
+| [Fine Quartz Jade](Item-Fine-Quartz-Jade) | Refined crafting component |
 
-### Nature Quartz Armor
-- Set bonus: life-infused effects (see item tooltips)
-
-### Reinforced Quartz Armor
-- Low-durability trigger: bonus thorn damage when durability is low
-
-All armor supports vanilla smithing trims.
+### Resonance Stones
+| Item | Description |
+| :--- | :--- |
+| [Resonance Stone](Item-Resonance-Stone) | Central item for Resonance Workbench recipes |
+| [Nature Resonance Stone](Item-Nature-Resonance-Stone) | Crafts Nature Quartz and Leaf Phasing potions |
+| [Blaze Resonance Stone](Item-Blaze-Resonance-Stone) | Crafts Blaze Quartz ingots |
 
 ---
 
 ## 🍲 Food
 
-| Item | Effect |
+| Food | Hunger | Effect |
+| :--- | :---: | :--- |
+| [Quartz Apple](Item-Quartz-Apple) | 1 | Nausea + Hunger |
+| [Quartz Refreshing Sweet Soup](Item-Quartz-Refreshing-Sweet-Soup) | 6 | Speed I, Haste I, Comfort I |
+| [Quartz Nether Fungus Aromatic Stew](Item-Quartz-Nether-Fungus-Aromatic-Stew) | 7 | Fire Resistance, Nourishment |
+| [Quartz Honey Pudding](Item-Quartz-Honey-Pudding) | 6 | Clears 1 harmful effect, Regeneration I, Comfort I |
+| [Quartz Splinter Bread](Item-Quartz-Splinter-Bread) | 5 | Prickly I for 60s |
+| [Roasted Seeds](Item-Roasted-Seeds) | 1 | None (extremely fast to eat) |
+
+---
+
+## ⚔️ Tools & Weapons
+
+### Reinforced Quartz Tier
+| Tool | Type |
 | :--- | :--- |
-| Quartz Apple | 1 hunger; applies Nausea + Hunger |
-| Quartz Refreshing Sweet Soup | 6 hunger; Speed I, Haste I, Comfort I (with Farmer's Delight) |
-| Quartz Nether Fungus Aromatic Stew | 7 hunger; Fire Resistance, Nourishment |
-| Quartz Honey Pudding | 6 hunger; clears 1 harmful effect, Regeneration I, Comfort I |
-| Quartz Splinter Bread | 5 hunger; grants Prickly I for 60s |
-| Roasted Seeds | 1 hunger; extremely fast to eat |
+| [Reinforced Quartz Sword](Item-Reinforced-Quartz-Sword) | Sword |
+| [Reinforced Quartz Axe](Item-Reinforced-Quartz-Axe) | Axe |
+| [Reinforced Quartz Pickaxe](Item-Reinforced-Quartz-Pickaxe) | Pickaxe |
+| [Reinforced Quartz Shovel](Item-Reinforced-Quartz-Shovel) | Shovel |
+| [Reinforced Quartz Hoe](Item-Reinforced-Quartz-Hoe) | Hoe |
+| [Reinforced Quartz Knife](Item-Reinforced-Quartz-Knife) | Farmer's Delight compatible knife |
+
+### Nature Quartz Tier
+All Nature Quartz tools grant bonus max health while held.
+
+| Tool | Special Ability |
+| :--- | :--- |
+| [Nature Quartz Sword](Item-Nature-Quartz-Sword) | +8 max health; 1% Strength II on hit |
+| [Nature Quartz Axe](Item-Nature-Quartz-Axe) | +8 max health; extra log drops, Haste II |
+| [Nature Quartz Pickaxe](Item-Nature-Quartz-Pickaxe) | +8 max health; bonus XP, Haste II |
+| [Nature Quartz Shovel](Item-Nature-Quartz-Shovel) | +8 max health; Aether-compatible flattening |
+| [Nature Quartz Hoe](Item-Nature-Quartz-Hoe) | +8 max health |
+| [Nature Quartz Knife](Item-Nature-Quartz-Knife) | +4 max health; double mob drops |
+
+### Blaze Quartz Tier
+All Blaze Quartz tools are fire-resistant and ignite targets for 5 seconds on hit.
+
+| Tool | Special Ability |
+| :--- | :--- |
+| [Blaze Quartz Sword](Item-Blaze-Quartz-Sword) | 4-hit combo triggers AOE fire burst |
+| [Blaze Quartz Axe](Item-Blaze-Quartz-Axe) | Right-click switches Normal / Charcoal mode |
+| [Blaze Quartz Pickaxe](Item-Blaze-Quartz-Pickaxe) | Auto-smelts ore drops |
+| [Blaze Quartz Shovel](Item-Blaze-Quartz-Shovel) | Sneak + right-click clears grass & flowers |
+| [Blaze Quartz Hoe](Item-Blaze-Quartz-Hoe) | No special ability |
+| [Blaze Quartz Knife](Item-Blaze-Quartz-Knife) | Cuts raw meat into cooked products on a cutting board |
+
+### Legendary Blades
+| Weapon | Special Ability |
+| :--- | :--- |
+| [Chaos Blade](Item-Chaos-Blade) | Random buffs/debuffs on hit; three-way right-click skill |
+| [Moonlight Blade](Item-Moonlight-Blade) | Scales with night, moon phase, and dimension |
+
+### Special Tools
+| Tool | Special Ability |
+| :--- | :--- |
+| [Quartz Jade Magic Wand](Item-Quartz-Jade-Magic-Wand) | Configurable-target wand |
+
+---
+
+## 🛡️ Armor
+
+All armor sets come in four pieces (Helmet, Chestplate, Leggings, Boots) and support vanilla smithing trims. See each set's dedicated page for piece-by-piece stats and trims.
+
+| Set | Set Effect |
+| :--- | :--- |
+| [Reinforced Quartz Armor](Armor-Reinforced-Quartz) | Bonus thorn damage when durability is low |
+| [Nature Quartz Armor](Armor-Nature-Quartz) | Life-infused bonuses |
+| [Blaze Quartz Armor](Armor-Blaze-Quartz) | Any piece: fire immunity, blocks ignition, sets melee attackers on fire. Full set: walk on source lava |
+
+---
+
+## 🛠️ Machines
+
+| Machine | Purpose |
+| :--- | :--- |
+| [Resonance Workbench](Item-Resonance-Workbench) | Custom crafting station with progress bar and explosion mechanics |
 
 ---
 
 ## 🧪 Potions & Tipped Arrows
 
-| Potion | Effect | Forms |
-| :--- | :--- | :--- |
-| **Prickly Potion** | Thorns reflect damage to melee attackers | Base / Long / Strong × Normal / Splash / Lingering / Arrow |
-| **Leaf Phasing Potion** | Pass through leaves & mangrove roots; immune to berry bushes | Base / Long × Normal / Splash / Lingering / Arrow |
-
----
-
-## 🪨 Materials & Machines
-
-### Metals
-| Item | Notes |
-| :--- | :--- |
-| Reinforced Quartz Ingot / Nugget / Block | Base tier |
-| Nature Quartz Ingot / Nugget / Block | Life tier |
-| Blaze Quartz Ingot / Nugget / Block | Fire tier |
-| Unsmelted Quartz Mixture | Pre-smelting material |
-
-### Resonance Items
-| Item | Purpose |
-| :--- | :--- |
-| Resonance Stone | Central item for Resonance Workbench recipes |
-| Nature Resonance Stone | Crafts Nature Quartz and Leaf Phasing potions |
-| Blaze Resonance Stone | Crafts Blaze Quartz ingots |
-
-### Other Materials
-| Item | Notes |
-| :--- | :--- |
-| Quartz Powder | Grind quartz on obsidian |
-| Quartz Splinter | Rare grinding drop |
-| Quartz Jade / Fine Quartz Jade | Magic wand and advanced recipes |
-| Quartz Jade Magic Wand | Custom wand that attacks configured mob types |
-
-### Machines
-| Item | Purpose |
-| :--- | :--- |
-| Resonance Workbench | Custom crafting station with progress bar and explosion mechanics |
+| Potion | Effect | Forms | Levels |
+| :--- | :--- | :--- | :--- |
+| [Prickly Potion](Potion-Prickly) | Thorns reflection to melee attackers | Normal / Splash / Lingering / Arrow | Base / Long / Strong |
+| [Leaf Phasing Potion](Potion-Leaf-Phasing) | Pass through leaves and mangrove roots; immune to berry bushes | Normal / Splash / Lingering / Arrow | Base / Long |
