@@ -3,6 +3,11 @@
 Here you can find all the important updates and changes for Quartz Enhanced.
 
 ---
+## [2.1.0]
+### Additions
+* **Blaze Quartz Armor**: While worn, sets enemies that attack you in melee on fire and grants immunity to fire-type damage. Wearing the full set allows you to walk on lava.
+
+---
 ## [2.0.0]
 ### Additions
 * **Blaze Quartz Sword**: Attacks set targets on fire for 5 seconds. It will not be destroyed when thrown into fire. Rapidly hitting 4 times in a row causes the 4th hit to deal fire damage to all creatures within 3 blocks in front of the player.
